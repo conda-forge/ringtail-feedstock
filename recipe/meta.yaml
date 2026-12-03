@@ -1,13 +1,13 @@
 {% set name = "ringtail" %}
-{% set version = "2.3.1" %}
+{% set version = "2.3.4" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/ringtail-{{ version }}.tar.gz
-  sha256: 2c48334a293975806672682ff4b66ec0e2b377b6e0983f0d8b662f92a36ab7cc
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/ringtail-{{ version }}.tar.gz
+  sha256: 40dc5d8e5b82e52d5a8902479169d7f93c4c22fc665713d8fdc1a1bfd1e41173
 
 build:
   noarch: python
